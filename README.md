@@ -18,7 +18,7 @@ QI connects three sources of understanding:
 
 | | What it tells us | Examples |
 |---|---|---|
-| **Systems** | What the software is actually doing | Code, APIs, logs, traces, environments |
+| **Systems** | What the software is actually doing | Code, APIs, environments, telemetry: metrics, logs, traces, events, profiles |
 | **Context** | Why it matters | Business rules, requirements, history, incidents, edge cases |
 | **People** | What is acceptable | Priorities, judgment, accountability, risk, ethics |
 
